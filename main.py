@@ -1,5 +1,5 @@
 from project_text import title
-
+#jjj
 print(title)
 
 name = input("Как тебя зовут?: ")
